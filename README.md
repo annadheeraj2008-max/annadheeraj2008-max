@@ -54,7 +54,7 @@
 # 📈 Contribution Graph
 
 <p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=annadheeraj2008-max&bg_color=0D1117&color=1E90FF&line=1E90FF&point=FFFFFF&area=true&area_color=1E90FF&title_color=1E90FF&hide_border=true&custom_title=Contribution%20Graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/annadheeraj2008-max/annadheeraj2008-max/main/contribution-graph.svg" width="100%" />
 </p>
 
 ---
