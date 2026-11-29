@@ -52,7 +52,7 @@
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=annadheeraj2008-max&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
----
+
 
 # 🚀 Languages & Tools
 
