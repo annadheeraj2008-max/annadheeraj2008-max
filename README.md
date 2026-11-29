@@ -49,9 +49,10 @@
 </td>
 
 <td width="65%">
-
-<img src="https://github-act-graph.rodriaum.com/graph?username=annadheeraj2008-max&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
+# 📈 Contribution Graph
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=annadheeraj2008-max&bg_color=0D1117&color=1E90FF&line=1E90FF&point=FFFFFF&area=true&area_color=1E90FF&title_color=1E90FF&hide_border=true&custom_title=Contribution%20Graph" width="100%" />
+</p>
 ---
 # 🚀 Languages & Tools
 
