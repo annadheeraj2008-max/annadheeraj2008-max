@@ -57,15 +57,25 @@ for k in range(5):
 dots = ""
 for i, d in enumerate(days):
     x, y = pts[i]
+    delay = 0.3 + i * (2.7 / (n - 1))
     if d["contributionCount"] > 0:
-        dots += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="#FFFFFF" stroke="#00BFFF" stroke-width="2"/>'
+        dots += f'<circle class="dt" style="animation-delay:{delay:.2f}s" cx="{x:.1f}" cy="{y:.1f}" r="5" fill="#FFFFFF" stroke="#00BFFF" stroke-width="2"/>'
     else:
-        dots += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.5" fill="#1E90FF" fill-opacity="0.7"/>'
+        dots += f'<circle class="dt" style="animation-delay:{delay:.2f}s" cx="{x:.1f}" cy="{y:.1f}" r="2.5" fill="#1E90FF" fill-opacity="0.7"/>'
     if i % 3 == 0 or i == n - 1:
         day = int(d["date"][-2:])
         dots += f'<text x="{x:.1f}" y="{base+24}" text-anchor="middle" fill="#8FA8C8" font-size="12" font-family="Segoe UI,Arial,sans-serif">{day}</text>'
 
+style = """<style>
+.ln{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3s ease-out forwards}
+.ar{opacity:0;animation:fade 1.5s ease-out 1.5s forwards}
+.dt{opacity:0;animation:fade .4s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fade{to{opacity:1}}
+</style>"""
+
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+{style}
 <defs>
 <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0%" stop-color="#1E90FF" stop-opacity="0.55"/>
@@ -79,8 +89,8 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewB
 <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="14" fill="#0A0F1F" stroke="#1E90FF" stroke-opacity="0.6" stroke-width="1.5"/>
 <text x="{W/2}" y="42" text-anchor="middle" fill="#00BFFF" font-size="22" font-weight="bold" font-family="Segoe UI,Arial,sans-serif">Contribution Graph</text>
 {grid}
-<path d="{area}" fill="url(#fill)"/>
-<path d="{line}" fill="none" stroke="#00BFFF" stroke-width="3" stroke-linejoin="round" filter="url(#glow)"/>
+<path class="ar" d="{area}" fill="url(#fill)"/>
+<path class="ln" pathLength="1" d="{line}" fill="none" stroke="#00BFFF" stroke-width="3" stroke-linejoin="round" filter="url(#glow)"/>
 {dots}
 </svg>'''
 
