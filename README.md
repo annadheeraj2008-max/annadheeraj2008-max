@@ -41,8 +41,8 @@
 </p>
 
 ---
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=annadheeraj2008-max&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-### 👀 Profile Views
+
+# 👀 Profile Views
 
 <img src="https://komarev.com/ghpvc/?username=annadheeraj2008-max&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
 
