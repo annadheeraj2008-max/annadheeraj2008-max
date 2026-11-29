@@ -50,8 +50,7 @@
 
 <td width="65%">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=annadheeraj2008-max&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
+<img src="https://github-act-graph.rodriaum.com/graph?username=annadheeraj2008-max&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 
 # 🚀 Languages & Tools
