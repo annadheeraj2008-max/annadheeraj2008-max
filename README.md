@@ -54,7 +54,7 @@
 # 📈 Contribution Graph
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/annadheeraj2008-max/annadheeraj2008-max/main/contribution-graph.svg" width="100%" />
+  <img src="https://raw.githubusercontent.com/annadheeraj2008-max/annadheeraj2008-max/main/contribution-graph.svg?v=2" width="100%" />
 </p>
 
 ---
